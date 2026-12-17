@@ -8,3 +8,9 @@ Em `assets/screens/` ficam `<projeto>-desktop` (16:10) e `<projeto>-mobile` (9:1
 SAPIENS já usa prints reais (.webp, dados fictícios); os outros ainda são ilustrações provisórias (.svg). Para usar prints reais, coloque os .png
 ali e troque a extensão nos `<img>` do `index.html`.
 Projetos: sapiens, camaleo, sheetmind, patrimonio.
+
+## Hospedagem (Vercel)
+Projeto estático, pronto para a Vercel: sem build, sem pasta de saída (raiz do repositório).
+`vercel.json` define cache longo para `assets/` e cabeçalhos básicos de segurança.
+Ao importar o repositório na Vercel: Framework Preset = **Other**, Build Command e
+Output Directory em branco. Não publicado ainda.
