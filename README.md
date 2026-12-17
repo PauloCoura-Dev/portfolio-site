@@ -13,4 +13,4 @@ Projetos: sapiens, camaleo, sheetmind, patrimonio.
 Projeto estático, pronto para a Vercel: sem build, sem pasta de saída (raiz do repositório).
 `vercel.json` define cache longo para `assets/` e cabeçalhos básicos de segurança.
 Ao importar o repositório na Vercel: Framework Preset = **Other**, Build Command e
-Output Directory em branco. Não publicado ainda.
+Output Directory em branco. Domínio: www.paulocoura.com.br (o domínio sem www redireciona para ele).
