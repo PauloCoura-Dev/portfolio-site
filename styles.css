@@ -43,6 +43,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(18,21,43,.72);backdrop-f
 header .wrap{display:flex;justify-content:space-between;align-items:center;height:3.8rem}
 .logo{font-weight:700;text-decoration:none;white-space:nowrap}.logo b{color:var(--amber);font-family:var(--mono)}
 nav{display:flex;gap:1rem;font-size:.88rem;color:var(--mute)}
+nav .wide{display:none}
 nav a{text-decoration:none;position:relative;padding:.3rem 0;transition:color .2s}
 nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--amber);transform:scaleX(0);transform-origin:left;transition:transform .25s}
 nav a:hover{color:var(--ink)}nav a:hover::after{transform:scaleX(1)}
@@ -85,6 +86,26 @@ nav a:hover{color:var(--ink)}nav a:hover::after{transform:scaleX(1)}
 .card .n{position:absolute;top:1.4rem;right:1.5rem;font:500 .8rem var(--mono);color:rgba(255,255,255,.25)}
 .card h3{font-size:1.25rem;margin-bottom:.4rem}
 .card p{color:var(--mute);font-size:.96rem}
+
+/* sobre */
+.about{display:grid;gap:2rem}
+.about-text{color:var(--mute);font-size:1.08rem;max-width:34rem;margin-top:1rem}
+.stats{display:grid;gap:.8rem;list-style:none;padding:0}
+.stats b{display:block;font-size:1.5rem;line-height:1.15;letter-spacing:-.02em;background:linear-gradient(100deg,var(--amber),var(--amber-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats span{color:var(--mute);font-size:.95rem}
+.stats .card{padding:1.3rem 1.5rem}
+
+/* dúvidas */
+.narrow{max-width:48rem}
+.faq{display:grid;gap:.7rem}
+.faq details{border:1px solid var(--line);border-radius:16px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.02));transition:border-color .25s}
+.faq details[open],.faq details:hover{border-color:rgba(255,176,32,.45)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.15rem 1.3rem;font-weight:500;font-size:1.05rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:1.9rem;height:1.9rem;border-radius:50%;display:grid;place-items:center;font:500 1.2rem var(--mono);color:var(--amber);background:rgba(255,176,32,.12);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 1.3rem 1.3rem;color:var(--mute);animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-6px)}}
 
 /* processo */
 .steps{display:grid;gap:1.6rem;counter-reset:s;position:relative}
@@ -144,6 +165,9 @@ footer h2{font-size:clamp(2.4rem,10vw,4.6rem);margin-bottom:1.6rem}
 @media(min-width:52rem){
  section{padding:7rem 0}
  .hero{padding:5rem 0 6rem}
+ nav .wide{display:inline}
+ nav{gap:1.4rem}
+ .about{grid-template-columns:1.2fr .8fr;gap:4rem;align-items:center}
  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
  .visual{display:block;position:relative}
  .visual{display:grid;place-items:center;position:relative;min-height:24rem}
