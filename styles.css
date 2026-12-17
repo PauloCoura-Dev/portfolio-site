@@ -144,6 +144,37 @@ nav a:hover{color:var(--ink)}nav a:hover::after{transform:scaleX(1)}
 .phone{position:absolute;right:0;bottom:0;width:24%;border:.32rem solid #07080f;border-radius:1.1rem;overflow:hidden;background:#fff;aspect-ratio:9/16;box-shadow:0 18px 40px rgba(0,0,0,.55);transform:translateZ(40px)}
 .phone img{width:100%;height:100%;object-fit:cover;object-position:top}
 
+/* páginas de projeto */
+.plinks{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin:0!important}
+.link.alt{color:var(--mute)}.link.alt:hover{color:var(--amber)}
+.phero{padding:3rem 0 2rem}
+.phero h1{font-size:clamp(2.6rem,11vw,4.8rem);display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1rem}
+.phero .pitch{font-size:1.15rem;max-width:36rem}
+.crumb{display:inline-flex;gap:.5rem;color:var(--mute);text-decoration:none;font-size:.92rem;margin-bottom:2rem;transition:color .2s}
+.crumb:hover{color:var(--amber)}
+.tight{padding:2.5rem 0}
+.duo{display:grid;gap:1rem}
+.duo p:last-child{font-size:1.08rem;color:var(--ink)}
+.feats{display:grid;gap:.8rem;list-style:none;padding:0;margin-top:1.6rem}
+.feats h3{font-size:1.12rem;margin-bottom:.3rem}
+.shots{display:grid;gap:2rem}
+.shot{margin:0}
+.shot a{display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.45);transition:transform .3s,border-color .3s}
+.shot a:hover{transform:translateY(-4px);border-color:rgba(255,176,32,.5)}
+.chrome{display:flex;gap:.4rem;padding:.7rem .9rem;background:#0c0e1e}
+.chrome i{width:.6rem;height:.6rem;border-radius:50%;background:#FF5F57}.chrome i:nth-child(2){background:#FEBC2E}.chrome i:nth-child(3){background:#28C840}
+.shot img{width:100%}
+figcaption{color:var(--mute);font-size:.9rem;margin-top:.8rem;text-align:center}
+.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr));gap:1.4rem;margin:2.5rem auto 0;max-width:44rem}
+.phones figure{margin:0}
+.handset{border:.4rem solid #07080f;border-radius:1.5rem;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5);aspect-ratio:9/18}
+.handset img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:3rem}
+.pager a{padding:1.2rem 1.3rem;border:1px solid var(--line);border-radius:16px;text-decoration:none;font-weight:500;transition:border-color .25s,transform .25s}
+.pager a:last-child{text-align:right}
+.pager a:hover{border-color:var(--amber);transform:translateY(-3px)}
+.pager small{display:block;color:var(--mute);font-weight:400;margin-bottom:.2rem}
+
 /* rodapé */
 footer{padding:5rem 0 2.5rem;border-top:1px solid var(--line);position:relative;overflow:hidden}
 footer h2{font-size:clamp(2.4rem,10vw,4.6rem);margin-bottom:1.6rem}
@@ -167,6 +198,9 @@ footer h2{font-size:clamp(2.4rem,10vw,4.6rem);margin-bottom:1.6rem}
  .hero{padding:5rem 0 6rem}
  nav .wide{display:inline}
  nav{gap:1.4rem}
+ .duo{grid-template-columns:1fr 1fr}
+ .feats{grid-template-columns:repeat(3,1fr)}
+ .phero{padding:4.5rem 0 2.5rem}
  .about{grid-template-columns:1.2fr .8fr;gap:4rem;align-items:center}
  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
  .visual{display:block;position:relative}

@@ -19,3 +19,8 @@ Output Directory em branco. Domínio: www.paulocoura.com.br (o domínio sem www 
 `demos/barbearia/` — site fictício com agendamento online (HTML, CSS e JS puros; os
 agendamentos ficam só no navegador, via localStorage). Fica em `/demos/barbearia/`
 e está marcado como `noindex`.
+
+## Páginas de projeto
+`projetos/<slug>/index.html` são geradas por `python3 tools/gerar_projetos.py`
+(textos e telas ficam na lista `PROJETOS` do script). O script também reescreve o `sitemap.xml`.
+Depois de editar o script, rode-o e faça commit do resultado.
