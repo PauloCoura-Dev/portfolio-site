@@ -24,3 +24,8 @@ e está marcado como `noindex`.
 `projetos/<slug>/index.html` são geradas por `python3 tools/gerar_projetos.py`
 (textos e telas ficam na lista `PROJETOS` do script). O script também reescreve o `sitemap.xml`.
 Depois de editar o script, rode-o e faça commit do resultado.
+
+## Medição de visitas
+Vercel Web Analytics (sem cookies). O `script.js` carrega `/_vercel/insights/script.js`
+só no site publicado e registra o evento `clique_whatsapp`. Precisa estar ativado no
+painel da Vercel (aba Analytics do projeto).

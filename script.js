@@ -69,6 +69,19 @@
     });
   }
 
+  // Medição de visitas (Vercel Web Analytics): sem cookies, só no site publicado
+  if (location.protocol === 'https:') {
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    const s = document.createElement('script');
+    s.defer = true;
+    s.src = '/_vercel/insights/script.js';
+    document.head.appendChild(s);
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest('a[href*="wa.me"]');
+      if (a) window.va('event', { name: 'clique_whatsapp', data: { pagina: location.pathname, botao: a.textContent.trim().slice(0, 40) || 'flutuante' } });
+    });
+  }
+
   // Rede de partículas do topo
   const cv = document.querySelector('.hero canvas');
   if (cv && !reduce) {
