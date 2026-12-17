@@ -1,7 +1,7 @@
 # Site pessoal — Paulo Coura
 
-Site estático (HTML + CSS, sem build). Para ver: abra `index.html` no navegador
-ou rode `python3 -m http.server 8000` e acesse http://localhost:8000.
+Site estático (HTML, CSS e JS, sem build na Vercel). Para ver: rode
+`python3 -m http.server 8000` na raiz e acesse http://localhost:8000.
 
 ## Trocar as telas dos projetos
 Em `assets/screens/` ficam `<projeto>-desktop` (16:10) e `<projeto>-mobile` (9:19).
@@ -20,10 +20,13 @@ Output Directory em branco. Domínio: www.paulocoura.com.br (o domínio sem www 
 agendamentos ficam só no navegador, via localStorage). Fica em `/demos/barbearia/`
 e está marcado como `noindex`.
 
-## Páginas de projeto
-`projetos/<slug>/index.html` são geradas por `python3 tools/gerar_projetos.py`
-(textos e telas ficam na lista `PROJETOS` do script). O script também reescreve o `sitemap.xml`.
-Depois de editar o script, rode-o e faça commit do resultado.
+## Como o site é gerado
+As páginas (`index.html`, `sobre/`, `servicos/`, `portfolio/`, `contato/` e `projetos/<slug>/`)
+são geradas por `python3 tools/gerar_site.py`. Os trechos de conteúdo ficam em `tools/partes/`
+e os dados dos projetos na lista `PROJETOS` do script, que também reescreve o `sitemap.xml`.
+Depois de editar, rode o script e faça commit do resultado. Não edite as páginas geradas à mão.
+Os caminhos são absolutos (`/styles.css`), então para ver localmente use
+`python3 -m http.server 8000` na raiz, e não a abertura direta do arquivo.
 
 ## Medição de visitas
 Vercel Web Analytics (sem cookies). O `script.js` carrega `/_vercel/insights/script.js`

@@ -42,11 +42,10 @@ h2{font-size:clamp(2rem,7vw,3.2rem);margin-bottom:.6rem}
 header{position:sticky;top:0;z-index:20;background:rgba(18,21,43,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;justify-content:space-between;align-items:center;height:3.8rem}
 .logo{font-weight:700;text-decoration:none;white-space:nowrap}.logo b{color:var(--amber);font-family:var(--mono)}
-nav{display:flex;gap:1rem;font-size:.88rem;color:var(--mute)}
-nav .wide{display:none}
+nav{display:flex;gap:.85rem;font-size:.86rem;color:var(--mute)}
 nav a{text-decoration:none;position:relative;padding:.3rem 0;transition:color .2s}
 nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--amber);transform:scaleX(0);transform-origin:left;transition:transform .25s}
-nav a:hover{color:var(--ink)}nav a:hover::after{transform:scaleX(1)}
+nav a:hover,nav a[aria-current]{color:var(--ink)}nav a:hover::after,nav a[aria-current]::after{transform:scaleX(1)}
 
 /* hero */
 .hero{padding:3rem 0 4rem;overflow:hidden}
@@ -117,7 +116,7 @@ nav a:hover{color:var(--ink)}nav a:hover::after{transform:scaleX(1)}
 .step p{color:var(--mute);font-size:.95rem}
 
 /* cta */
-.cta{margin-top:3.5rem;position:relative;text-align:center;padding:2.6rem 1.4rem;border-radius:calc(var(--r) + 4px);background:linear-gradient(var(--navy),var(--navy)) padding-box,conic-gradient(from var(--a),var(--amber),transparent 30%,var(--amber-2) 60%,transparent 80%,var(--amber)) border-box;border:2px solid transparent;animation:spin 7s linear infinite;box-shadow:0 30px 80px rgba(255,176,32,.12)}
+.cta{margin-top:3rem;position:relative;text-align:center;padding:2.6rem 1.4rem;border-radius:calc(var(--r) + 4px);background:linear-gradient(var(--navy),var(--navy)) padding-box,conic-gradient(from var(--a),var(--amber),transparent 30%,var(--amber-2) 60%,transparent 80%,var(--amber)) border-box;border:2px solid transparent;animation:spin 7s linear infinite;box-shadow:0 30px 80px rgba(255,176,32,.12)}
 .cta h3{font-size:clamp(1.7rem,6.5vw,2.4rem);margin-bottom:.5rem}
 .cta p{color:var(--mute);margin-bottom:1.5rem}
 
@@ -176,10 +175,16 @@ figcaption{color:var(--mute);font-size:.9rem;margin-top:.8rem;text-align:center}
 .pager small{display:block;color:var(--mute);font-weight:400;margin-bottom:.2rem}
 
 /* rodapé */
-footer{padding:5rem 0 2.5rem;border-top:1px solid var(--line);position:relative;overflow:hidden}
-footer h2{font-size:clamp(2.4rem,10vw,4.6rem);margin-bottom:1.6rem}
-.links{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:3rem}
-.foot{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;justify-content:space-between;color:var(--mute);font-size:.85rem}
+.more{margin-top:2rem;text-align:center}
+.about-page{align-items:start}
+.about-photo .avatar-wrap{position:static;width:9rem;height:9rem}
+.contact-info{margin-top:2rem}
+footer{padding:3rem 0 2.5rem;border-top:1px solid var(--line);position:relative;overflow:hidden}
+.links{display:flex;flex-wrap:wrap;gap:.8rem}
+.foot-top{display:grid;gap:1.2rem;margin-bottom:2rem}
+.foot-nav{display:flex;flex-wrap:wrap;gap:.5rem 1.3rem;color:var(--mute);font-size:.92rem}
+.foot-nav a{text-decoration:none;transition:color .2s}.foot-nav a:hover,.foot-nav a[aria-current]{color:var(--amber)}
+.foot{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;justify-content:space-between;color:var(--mute);font-size:.85rem;padding-top:1.5rem;border-top:1px solid var(--line)}
 .foot a{text-decoration:none}.foot a:hover{color:var(--amber)}
 .ghost-sym{position:absolute;right:-2rem;bottom:-3.5rem;font:700 16rem/1 var(--mono);color:rgba(255,255,255,.03);pointer-events:none;user-select:none}
 
@@ -196,8 +201,11 @@ footer h2{font-size:clamp(2.4rem,10vw,4.6rem);margin-bottom:1.6rem}
 @media(min-width:52rem){
  section{padding:7rem 0}
  .hero{padding:5rem 0 6rem}
- nav .wide{display:inline}
  nav{gap:1.4rem}
+ .foot-top{grid-template-columns:1fr auto auto;gap:3rem;align-items:center}
+ .about.about-page{grid-template-columns:auto 1.2fr .9fr;gap:3rem;align-items:start}
+ .about-photo .avatar-wrap{width:12rem;height:12rem}
+ .contact-info{grid-template-columns:1fr 1fr}
  .duo{grid-template-columns:1fr 1fr}
  .feats{grid-template-columns:repeat(3,1fr)}
  .phero{padding:4.5rem 0 2.5rem}
